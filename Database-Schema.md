@@ -6,12 +6,12 @@
 |  column name | data type  | details   | 
 |---|---|---|
 | id | integer  | not null, primary key  | 
-| username  | varchar(50)  | not null, unique |   
+| username  | varchar(30)  | not null, unique |   
 | firstName  | varchar(50)   | not null   | 
 | lastName | varchar(50)  |  not null  | 
-| email  | varchar(100)  |  not null, unique  |   
+| email  | varchar(256)  |  not null, unique  |   
 | phone  | varchar(20)  |  not null  |   
-| password  | varchar | not null   |   
+| password  | varchar(60) | not null   |   
 * indexes on email username
 
 
@@ -50,8 +50,8 @@
 | title | varchar(255)  | not null  |
 | description | text  |  |
 |  intervalDays |  integer |  not null |
-| imageUrl | integer |  not null |
-| iconClass | integer |  not null |
+| imageUrl | varchar(255) |  not null |
+| iconClass | varchar(20) |  not null |
 
 
 ### Categories
