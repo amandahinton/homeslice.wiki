@@ -24,6 +24,7 @@
 |  state | varchar(2)  |  not null |
 |  zipcode | varchar(10)  | not null |
 |  userId | integer | not null |
+| photoUrl | varchar(255) |  not null |
 |  sqft | integer  | not null |
 |  beds | integer  |  not null |
 |  baths | integer  | not null |
