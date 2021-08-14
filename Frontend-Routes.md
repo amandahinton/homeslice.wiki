@@ -41,8 +41,8 @@ This page displays all of the available details of an individual event with "sch
 
 ## /bookings/new
 This page displays a form for creating a custom booking. This is based on one event that acts as a template to be edited.
-* GET /events/new
-* POST /events/new
+* GET /bookings/new
+* POST /bookings/new
 
 ## /bookings/:id
 This page displays a form with which a logged in user can edit a booking. Includes buttons to save the update or delete the event completely.
