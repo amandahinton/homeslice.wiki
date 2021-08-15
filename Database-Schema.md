@@ -71,4 +71,4 @@
 * foreignKey categoryId references Categories.id
 
 ## Schema Diagram
-![](https://github.com/amandahinton/homeslice/blob/main/design/database/homeslice_schema.png)
+![](https://github.com/amandahinton/homeslice/blob/main/design/database/database_schema.png)
