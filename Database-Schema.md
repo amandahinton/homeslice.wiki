@@ -9,10 +9,10 @@
 | username  | varchar(30)  | not null, unique |   
 | firstName  | varchar(50)   | not null   | 
 | lastName | varchar(50)  |  not null  | 
-| email  | varchar(256)  |  not null, unique  |   
+| email  | varchar(250)  |  not null, unique  |   
 | phone  | varchar(20)  |  not null  |   
 | password  | varchar(60) | not null   |   
-* indexes on email username
+* indexes on email and username
 
 
 ### Homes
