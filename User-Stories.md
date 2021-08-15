@@ -88,6 +88,8 @@
     * When I'm on my home’s page:
         * I can view all of the bookings connected to my home’s id
             * So that I can see all upcoming events scheduled for my home.
+        * I want to view the bookings in chronological order
+            * So I can see my next task at a glance.
 
 ### Updating Bookings
 * As a logged in user, I want to be able to edit my bookings by clicking an “Edit” button on the booking.
