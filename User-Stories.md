@@ -43,7 +43,7 @@
     * When I'm on the homepage:
         * I can see various categories of events offered
             * So that I understand the value of the app.
-* As a logged in user, I can view all available events available on the app.
+* As a logged in user, I can view all events available on the app.
     * When I'm on the homepage, event listing page, or event category page:
         * I can see the details of any event by clicking the title or image
             * So that I can learn about different events and determine if that event is relevant to my home.
