@@ -52,7 +52,6 @@
 | description | text  |  |
 |  intervalDays |  integer |  not null |
 | imageUrl | varchar(255) |  not null |
-| iconClass | varchar(20) |  not null |
 
 
 ### Categories
@@ -60,6 +59,7 @@
 |---|---|---|
 | id | integer  | not null, primary key  | 
 |  type | varchar(50)  | not null |
+| iconClass | varchar(20) |  not null |
 
 ### Events_Categories
 |  column name | data type  | details   | 
