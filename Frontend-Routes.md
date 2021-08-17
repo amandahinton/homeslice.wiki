@@ -16,14 +16,14 @@ Login will be displayed as a modal
 The homepage displays various categories of events with 2-3 events per category, with a link to see all related events. Logged in users have a button to go to their profile page. Logged out users have a register button.
 * GET /
 
-## /users/:id
-This page shows the user's profile page, which includes their home/s and bookings. Only the homeowner can see the home's page. 
-Bonus: calendar view of events
-Bonus: icon snippet preview of events in list
-* GET users/:id
+## /homes
+This page shows the user's profile page, which includes their home/s and the next upcoming booking. Only the homeowner can see their homes and only their homes are displayed.
+* GET homes
 
 ## /homes/:id
-This page displays all the bookings for one of the user's homes. Only the homeowner can see the home's page.
+This page displays all the bookings for one of the user's homes. Only the homeowner can see the home's page. 
+Bonus: calendar view of events
+Bonus: icon snippet preview of events in list
 * GET /homes/:id (view a home and its bookings)
 * PUT /homes/:id (update a home)
 * DELETE /homes/:id (delete a home)
