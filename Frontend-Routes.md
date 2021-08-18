@@ -19,6 +19,7 @@ The homepage displays various categories of events with 2-3 events per category,
 ## /homes
 This page shows the user's profile page, which includes their home/s and the next upcoming booking. Only the homeowner can see their homes and only their homes are displayed.
 * GET homes
+* POST homes
 
 ## /homes/:id
 This page displays all the bookings for one of the user's homes. Only the homeowner can see the home's page. 
